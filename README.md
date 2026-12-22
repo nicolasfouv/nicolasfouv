@@ -10,7 +10,7 @@
 ### 🙋‍♂️ Sobre mim
 Estudo Engenharia de Computação na UERJ, com formatura prevista para o fim de 2027, e procuro estágio em desenvolvimento de software.
 <br/><br/>
-Desde julho de 2025 desenvolvo o SiRAI na Iniciação à Docência. O sistema reúne os dados de pesquisa do LEIMa, laboratório da UNESP que estuda mamíferos, que antes ficavam em planilhas. Faço o frontend em React, a API em Express e a modelagem do banco em MySQL, com os tipos TypeScript compartilhados entre frontend e backend. Cada pesquisador só vê e edita o que o administrador liberou, formulário por formulário. Agora estou passando os dados antigos para o banco, com scripts SQL que conferem as planilhas antes de cada carga.
+Desde julho de 2025 desenvolvo o SiRAI na Iniciação à Docência. O sistema reúne os dados de pesquisa do LEIMa, laboratório da UNESP que estuda mamíferos, que antes ficavam em planilhas. Faço o frontend em React, a API em Express e a modelagem do banco em MySQL, com os tipos TypeScript compartilhados entre frontend e backend. Cada pesquisador só vê e edita o que o administrador liberou, formulário por formulário. Agora estou passando os dados antigos para o banco, com scripts SQL que conferem as planilhas antes de cada migração.
 <br/><br/>
 Também uso Python para análise de dados e métodos numéricos, como nos outros dois projetos desta página.
 
